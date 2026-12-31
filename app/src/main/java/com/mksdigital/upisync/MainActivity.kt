@@ -174,3 +174,5 @@ class MainActivity : AppCompatActivity() {
         }
         val prefs = getSharedPreferences(UpiNotificationListenerService.PREFS_NAME, Context.MODE_PRIVATE)
 statusView.text = "Last Event:\n" + (prefs.getString(UpiNotificationListenerService.KEY_LAST_STATUS, "No payment alerts forwarded yet.") ?: "")
+    }
+}
