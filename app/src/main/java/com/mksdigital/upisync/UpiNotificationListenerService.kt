@@ -51,7 +51,7 @@ class UpiNotificationListenerService : NotificationListenerService() {
         if (fullMsg.isEmpty()) return
 
         val looksLikePayment = Regex(
-            "(received|credited|paid|rs\.?|inr|₹|utr|rrn|upi)",
+            "(received|credited|paid|rs\\.?|inr|₹|utr|rrn|upi)",
             RegexOption.IGNORE_CASE
         ).containsMatchIn(fullMsg)
 
