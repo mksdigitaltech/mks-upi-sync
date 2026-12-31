@@ -173,7 +173,4 @@ class MainActivity : AppCompatActivity() {
             "Status: Notification Access DISABLED — tap button 1 below"
         }
         val prefs = getSharedPreferences(UpiNotificationListenerService.PREFS_NAME, Context.MODE_PRIVATE)
-        statusView.text = "Last Event:
-" + (prefs.getString(UpiNotificationListenerService.KEY_LAST_STATUS, "No payment alerts forwarded yet.") ?: "")
-    }
-}
+statusView.text = "Last Event:\n" + (prefs.getString(UpiNotificationListenerService.KEY_LAST_STATUS, "No payment alerts forwarded yet.") ?: "")
